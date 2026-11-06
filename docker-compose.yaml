@@ -3,7 +3,7 @@ services:
     image: postgres:16
     environment:
       POSTGRES_USER: analyst
-      POSTGRES_PASSWORD: change_me
+      POSTGRES_PASSWORD: mysecretpassword
       POSTGRES_DB: warehouse
     ports:
       - "5432:5432"
