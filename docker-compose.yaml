@@ -20,6 +20,19 @@ services:
       - metabase_data:/metabase-data
     depends_on:
       - postgres
+      
+  api:
+    build: ./api
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      PGUSER: analyst
+      PGPASSWORD: mysecretpassword
+      PGDATABASE: warehouse
+    depends_on:
+      - postgres
+    ports:
+      - "3001:3001"
     
 volumes:
   pgdata:
