@@ -1,2 +1,6 @@
-# Virtual Enviornment 
-.venv/deactivate
+.venv/
+.env
+node_modules/
+dist/
+__pycache__/
+.DS_Store
