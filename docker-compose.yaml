@@ -31,8 +31,13 @@ services:
       PGDATABASE: ${POSTGRES_DB}
     depends_on:
       - postgres
+  
+  web:
+    build: ./web
     ports:
-      - "3001:3001"
+      - "8080:80"
+    depends_on:
+      - api
     
 volumes:
   pgdata:
